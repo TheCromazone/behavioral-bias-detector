@@ -3,6 +3,9 @@ Behavioral Bias Detector - Flask Web Application
 Detects behavioral economics biases in any product's pricing structure
 """
 
+import os
+import sys
+
 from flask import Flask, render_template, request, jsonify
 from bias_detector import BiasMatcher, EXAMPLES
 import json
@@ -82,4 +85,7 @@ def load_example():
 
 
 if __name__ == "__main__":
-    app.run(debug=True, port=5000)
+    # macOS keeps port 5000 for the AirPlay Receiver, so the Mac default is 5001.
+    # PORT overrides it on any machine.
+    default_port = 5001 if sys.platform == "darwin" else 5000
+    app.run(debug=True, port=int(os.environ.get("PORT", default_port)))

@@ -119,7 +119,7 @@ pip install -r requirements.txt
 python app.py
 ```
 
-The app will start on `http://localhost:5000`
+The app will start on `http://localhost:5000` (`http://localhost:5001` on a Mac, where AirPlay holds port 5000; set `PORT` to choose another)
 
 ## Usage
 
