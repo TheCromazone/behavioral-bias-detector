@@ -8,7 +8,7 @@ pip install -r requirements.txt
 python app.py
 ```
 
-Visit `http://localhost:5000` in your browser.
+Visit `http://localhost:5000` (`http://localhost:5001` on a Mac, where AirPlay holds port 5000; set `PORT` to choose another) in your browser.
 
 ## First Steps
 
